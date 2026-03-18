@@ -1,0 +1,7 @@
+{
+  "name": "FitAssess AI",
+  "description": "A comprehensive body and fitness assessment tool powered by AI to provide personalized health insights and workout recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
